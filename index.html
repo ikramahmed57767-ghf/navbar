@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #d3d3d3;
+            font-family: Arial, sans-serif;
+            padding: 40px 20px;
+        }
+
+        nav {
+            background-color: #0a0a0a;
+            border-radius: 12px;
+            max-width: 900px;
+            margin: 0 auto 30px auto;
+            padding: 16px 28px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+
+        .logo {
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .links {
+            display: flex;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .links a {
+            color: #ccc;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .links a:hover {
+            color: white;
+        }
+
+
+        .links a.active {
+            color: white;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 4px;
+        }
+
+        
+        .btn-filled {
+            background-color: #d4e157;
+            color: #111 !important;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+
+        .btn-filled:hover {
+            background-color: #c5d147;
+        }
+
+        
+        .btn-outline {
+            border: 1px solid #ccc;
+            color: #ccc !important;
+            padding: 8px 16px;
+            border-radius: 20px;
+        }
+
+        .btn-outline:hover {
+            border-color: white;
+            color: white !important;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">LOGO</div>
+        <div class="links">
+            <a href="#">About us</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Services</a>
+            <a href="#" class="btn-filled">Contact us</a>
+        </div>
+    </nav>
+
+    <nav>
+        <div class="logo">LOGO</div>
+        <div class="links">
+            <a href="#" class="active">About us</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Services</a>
+            <a href="#" class="btn-filled">Contact us</a>
+        </div>
+    </nav>
+
+    <nav>
+        <div class="logo">LOGO</div>
+        <div class="links">
+            <a href="#">About us</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Services</a>
+            <a href="#" class="btn-outline">Contact us</a>
+        </div>
+    </nav>
+
+</body>
+</html>
